@@ -1,0 +1,186 @@
+
+#logo img {
+	width: 35px;
+	height: 35px;
+	border-radius: 50%;
+}
+
+nav .nav-link {
+	font-family: "Slabo 27px", "Montserrat";
+	font-weight: 500;
+	font-style: Medium;
+	font-size: 18px;
+	color: #f05e83 !important;
+
+}
+
+#landing {
+	background-color: #701d35;
+	height: 700px;
+	background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+#title {
+	font-family: "Slabo 27px", "Montserrat";
+	font-weight: 600;
+	font-size: 64px;
+	line-height: 72px;
+	width: 493px;
+	height: 124px;
+
+}
+
+#landing p {
+	font-family: "Slabo 27px", "Montserrat";
+	font-weight: 400;
+	font-size: 24px;
+	line-height: 30px;
+	width: 413px;
+	height: 124px;
+}
+
+#landing img {
+	border-radius: 25%;
+}
+
+.card {
+	width: 25rem;
+	border-radius: 3%;
+	box-shadow: 0px 4px 23px 0px rgba(0, 0, 0, 0.25);
+}
+
+#tools {
+	background-color: #701d35;
+	height: 750px;
+	background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+#tools-title {
+	font-family: "Slabo 27px", "Montserrat";
+	font-weight: 400;
+	font-size: 15px;
+}
+
+#tools-img img {
+	width: 175px;
+	height: 175px;
+}
+
+.map-iframe {
+	width: 550px;
+	height: 325px;
+	border: 0;
+}
+
+.social-icon {
+	width: 30px;
+	height: 30px;
+}
+
+
+
+/*chatgpt*/
+
+/* Contact Section */
+#contact {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contact-section h2 {
+    color: #003b7a;
+}
+
+
+/* Map */
+.map-box iframe {
+    width: 350px;
+    height: 250px;
+}
+
+/* Form */
+.form-box {
+    background-color: #eaf3ff;
+    width: 350px;
+}
+
+.form-box input,
+.form-box textarea {
+    width: 100%;
+}
+
+.form-box textarea {
+    height: 90px;
+    resize: none;
+}
+
+.form-footer {
+    display: flex;}
+
+.icons i {
+    font-size: 20px;
+    margin-right: 10px;
+    color: #003b7a;
+}
+
+.submit-btn {
+    background-color: #3b82f6;
+    color: white;
+    padding: 8px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+.submit-btn:hover {
+    background-color: #1e60d4;
+}
+
+/* Footer */
+footer {
+    background-color: #003b7a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* Modal */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Show modal when targeted */
+.modal:target {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+}
+
+.close-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 20px;
+    background-color: #3b82f6;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
